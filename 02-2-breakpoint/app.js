@@ -1,4 +1,5 @@
 function calculateAverage(numbers) {
+  debugger;
   let sum = 0;
   for (let i = 0; i <= numbers.length; i += 1) {
     sum += numbers[i];
@@ -7,6 +8,7 @@ function calculateAverage(numbers) {
 }
 
 function removeEvenNumbers(numbers) {
+  debugger;
   const filteredNumbers = [];
   for (let i = 0; i < numbers.length; i += 1) {
     if (numbers[i] / 2 !== 2) {
@@ -16,7 +18,6 @@ function removeEvenNumbers(numbers) {
   return filteredNumbers;
 }
 
-// Main code execution
 const data = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
 console.log(`Original data: ${data}`);
 
